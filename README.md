@@ -75,20 +75,47 @@ redflag-fraud-detection/
 
 All query result screenshots are stored in the `screenshots/` folder.
 
-| Pattern | Screenshot File |
-|---------|-----------------|
-| P1 - Velocity Fraud | `screenshots/ss1.png` |
-| P2 - Round-Amount Clustering | `screenshots/ss2.png` |
-| P3 - Card Testing | `screenshots/ss3.png` |
-| P4 - Failed-Then-Succeeded | `screenshots/ss4.png` |
-| P5 - Odd-Hour Concentration | `screenshots/ss5.png` |
-| P6 - Mule Accounts | `screenshots/ss6.png` |
-| P7 - Refund Abuse | `screenshots/ss7.png` |
-| P8 - Merchant Collusion | `screenshots/ss8.png` |
-| P9 - Just-Under-Threshold | `screenshots/ss9.png` |
-| P10 - Dormant-Then-Active | `screenshots/ss10.png` |
-| P11 - Velocity Spike | `screenshots/ss11_1.png`, `screenshots/ss11_2.png` |
-| P12 - Geographic Impossibility | `screenshots/ss12_1.png`, `screenshots/ss12_2.png` |
+### Image Gallery
+
+#### P1 - Velocity Fraud
+![P1](screenshots/ss1.png)
+
+#### P2 - Round-Amount Clustering
+![P2](screenshots/ss2.png)
+
+#### P3 - Card Testing
+![P3](screenshots/ss3.png)
+
+#### P4 - Failed-Then-Succeeded
+![P4](screenshots/ss4.png)
+
+#### P5 - Odd-Hour Concentration
+![P5](screenshots/ss5.png)
+
+#### P6 - Mule Accounts
+![P6](screenshots/ss6.png)
+
+#### P7 - Refund Abuse
+![P7](screenshots/ss7.png)
+
+#### P8 - Merchant Collusion
+![P8](screenshots/ss8.png)
+
+#### P9 - Just-Under-Threshold
+![P9](screenshots/ss9.png)
+
+#### P10 - Dormant-Then-Active
+![P10](screenshots/ss10.png)
+
+#### P11 - Velocity Spike
+![P11 Part 1](screenshots/ss11_1.png)
+![P11 Part 2](screenshots/ss11_2.png)
+
+#### P12 - Geographic Impossibility
+![P12 Part 1](screenshots/ss12_1.png)
+![P12 Part 2](screenshots/ss12_2.png)
+
+---
 
 ## 🔍 The 12 Fraud Patterns
 
@@ -162,6 +189,4 @@ This project shows you can apply SQL to **real business problems** — something
 
 ---
 
----
-
-*Last updated: July 2026*
+*Last updated: 12 July 2026*
