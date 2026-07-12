@@ -182,11 +182,4 @@ All query result screenshots are stored in the `screenshots/` folder.
 
 ---
 
-## 🏆 Why This Project Matters
-
-Most freshers submit calculator apps or weather apps.  
-This project shows you can apply SQL to **real business problems** — something hiring managers at Razorpay, PhonePe, Cred, and Slice actually care about.
-
----
-
 *Last updated: 12 July 2026*
